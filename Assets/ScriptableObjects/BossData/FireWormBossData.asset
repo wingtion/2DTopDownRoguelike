@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3ef166fb47f39d4d945eb22205afa7a, type: 3}
+  m_Name: FireWormBossData
+  m_EditorClassIdentifier: 
+  maxHealth: 1500
+  moveSpeed: 2.2
+  hasProjectileAttack: 1
+  projectilePrefab: {fileID: 256827115027885444, guid: a5d8fc863ee9c074aac7d813bc027958, type: 3}
+  projectileAttackRate: 4
+  projectileSpeed: 12
+  projectileDamage: 20
+  possiblePatterns: 0000000001000000
+  patternChangeInterval: 3
+  minBurstCount: 5
+  maxBurstCount: 6
+  minBurstDelay: 0.1
+  maxBurstDelay: 0.3
+  attackWarningSound: {fileID: 8300000, guid: c9e500809a59c334d9b1f24133dd6284, type: 3}
+  warningSoundVolume: 0.15

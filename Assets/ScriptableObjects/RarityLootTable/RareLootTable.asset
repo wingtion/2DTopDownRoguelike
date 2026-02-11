@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 681dae74211b402438f7900b3d538ff4, type: 3}
+  m_Name: RareLootTable
+  m_EditorClassIdentifier: Assembly-CSharp::RarityLootTable
+  entries:
+  - item: {fileID: 11400000, guid: 4a7349b1e343f094286479aa200a1002, type: 2}
+    weight: 2
+  - item: {fileID: 11400000, guid: eeb799a07b56e8548ae9f369161123b4, type: 2}
+    weight: 1
+  - item: {fileID: 11400000, guid: 77727389789241c4fbeae6f322d0d5a2, type: 2}
+    weight: 1
+  - item: {fileID: 11400000, guid: 01dab7ccf479f934e8f1d2146027c164, type: 2}
+    weight: 1
